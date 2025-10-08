@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Pacifico&display=swap');
+@import './variables.css';
+
+/* Base body styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--brand-gray-light);
+  color: var(--brand-gray-dark);
+}
+
+/* Headings use cursive brand font */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-cursive);
+  color: var(--brand-blue);
+  margin: 0;
+}
+
+/* Buttons */
+button {
+  font-family: var(--font-sans);
+  border-radius: 4px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  cursor: pointer;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--brand-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  border-bottom: 1px solid #ccc;
+}
+
+.navbar .brand {
+  font-family: var(--font-cursive);
+  font-size: 2rem;
+  color: var(--brand-blue);
+}

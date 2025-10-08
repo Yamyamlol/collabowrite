@@ -1,0 +1,25 @@
+/* variables.css */
+:root {
+  /* Brand Colors */
+  --brand-blue: #4A90E2;    /* softer, modern blue */
+  --brand-orange: #F5A623;  /* warm accent */
+  --brand-gray-light: #F7F8FA;
+  --brand-gray-dark: #333333;
+  --brand-white: #FFFFFF;
+
+  /* Typography */
+  --font-sans: 'Roboto', sans-serif;
+  --font-cursive: 'Pacifico', cursive;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
